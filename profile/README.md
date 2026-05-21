@@ -1,50 +1,35 @@
 # PayZu
 
-**Tecnologia Financeira Inovadora. Experiência que impulsiona negócios.**
+**Infraestrutura financeira que impulsiona negócios.**
 
-🔗 [Site oficial](http://payzu.com.br)  
-📩 Contato: [faleconosco@payzuplus.com.br](mailto:faleconosco@payzuplus.com.br)
-
----
-
-## Sobre nós
-
-A **PayZu** é uma plataforma financeira completa que combina **tecnologia avançada** e **soluções inovadoras** para pessoas e empresas.  
-Nossa missão é transformar o acesso a serviços financeiros com **agilidade**, **segurança** e **experiência única**, ajudando a impulsionar negócios e a melhorar vidas.
+[payzu.com.br](https://payzu.com.br) · [docs.payzu.com.br](https://docs.payzu.com.br) · [status.payzu.com.br](https://status.payzu.com.br) · [suporte.payzu.com.br](https://suporte.payzu.com.br)
 
 ---
 
-## Nossas Soluções
+A PayZu oferece uma plataforma financeira completa com APIs REST, webhooks em tempo real e SDKs prontos em múltiplas linguagens, para empresas que precisam de Pix em alto volume, conta digital, cartões e crypto.
 
-| Público               | Soluções                                                      |
-|------------------------|----------------------------------------------------------------|
-| **Pessoa Física**      | Conta digital, cartões internacionais, investimentos e telecomunicações financeiras |
-| **Empresas**           | Gestão de pagamentos, folha de pagamento, contas empresariais, crédito e cartões corporativos |
-| **Projetos Especiais** | PayZu Plus (pagamentos avançados), PayZu Club (benefícios), PayZu Cap (promoções) e PayZu Social (projetos sociais) |
+## Para desenvolvedores
 
----
+| Recurso                                                                                | O que tem                                                                |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| [docs.payzu.com.br](https://docs.payzu.com.br)                                         | Documentação oficial em PT, EN e 中文                                     |
+| [docs.payzu.com.br/docs/pix-processamento/endpoints](https://docs.payzu.com.br/docs/pix-processamento/endpoints) | 29 endpoints Pix com try-it interativo                |
+| [dev.payzu.com.br](https://dev.payzu.com.br)                                           | Postman público com mock server, Bearer Auth, environments               |
+| [github.com/PayZuPlus/payzu-sdks](https://github.com/PayZuPlus/payzu-sdks)              | SDKs oficiais Node, Python, Go e PHP gerados do OpenAPI                  |
+| [docs.payzu.com.br/openapi.json](https://docs.payzu.com.br/openapi.json)                | Especificação OpenAPI 3 source-of-truth                                  |
 
-## O que oferecemos
+## 5 produtos
 
-- Conta digital simples e segura
-- Cartões internacionais sem anuidade
-- Plataforma de investimentos de alta performance
-- Pagamentos nacionais e internacionais com agilidade
-- Soluções personalizadas para empresas
-- Projetos sociais com foco em inclusão e impacto positivo
+| Produto              | API REST | Documentação                                                                                       |
+| -------------------- | -------- | -------------------------------------------------------------------------------------------------- |
+| **Pix Processamento** | 29 endpoints | [docs.payzu.com.br/docs/pix-processamento](https://docs.payzu.com.br/docs/pix-processamento)        |
+| **Conta Digital**     | em breve | [docs.payzu.com.br/docs/conta-digital](https://docs.payzu.com.br/docs/conta-digital)                |
+| **Cartão de Crédito** | em breve | [docs.payzu.com.br/docs/cartao](https://docs.payzu.com.br/docs/cartao)                              |
+| **PayZu Cell**        | em breve | [docs.payzu.com.br/docs/cell](https://docs.payzu.com.br/docs/cell)                                  |
+| **Crypto**            | em breve | [docs.payzu.com.br/docs/crypto](https://docs.payzu.com.br/docs/crypto)                              |
 
----
+## Contato
 
-## Vamos juntos impulsionar o futuro
-
-Acreditamos que a tecnologia financeira pode transformar a relação das pessoas e empresas com o dinheiro, oferecendo mais liberdade, autonomia e prosperidade.
-
-🚀 **PayZu — Potencializando a sua experiência financeira.**
-
----
-
-## Fale conosco
-
-Quer saber mais ou integrar nossas soluções?  
-📬 **Email:** [faleconosco@payzuplus.com.br](mailto:faleconosco@payzuplus.com.br)  
-🌐 **Website:** [payzu.com.br](http://payzu.com.br)
+- Comercial: [faleconosco@payzuplus.com.br](mailto:faleconosco@payzuplus.com.br)
+- Suporte técnico: [suporte.payzu.com.br](https://suporte.payzu.com.br)
+- Abrir conta: [abrirconta.payzu.com.br](https://abrirconta.payzu.com.br)
