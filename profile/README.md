@@ -29,7 +29,7 @@ Integre Pix, contas digitais, cartões e abertura de contas com as APIs da PayZu
 | [Coleções do Postman](https://docs.payzu.com.br/postman) | Uma coleção por produto |
 | [Sandbox](https://docs.payzu.com.br/sandbox) | Credencial de teste do PayZu Pix, sem dinheiro real |
 | [MCP](https://ia.payzu.com.br) | A conta PayZu no Claude, Cursor e outros agentes de IA, em [PayZuAI/payzu-mcp](https://github.com/PayZuAI/payzu-mcp) |
-| [llms.txt](https://docs.payzu.com.br/llms.txt) | A documentação inteira em texto, para IA |
+| [llms.txt](https://docs.payzu.com.br/llms.txt) | Índice da documentação para IA; o texto completo dos guias está em [llms-full.txt](https://docs.payzu.com.br/llms-full.txt) |
 
 ## Contato
 
