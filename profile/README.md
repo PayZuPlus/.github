@@ -6,27 +6,30 @@
 
 ---
 
-A PayZu oferece uma plataforma financeira completa com APIs REST, webhooks em tempo real e SDKs prontos em múltiplas linguagens, para empresas que precisam de Pix em alto volume, conta digital, cartões e crypto.
+Integre Pix, contas digitais, cartões e abertura de contas com as APIs da PayZu.
+
+## Produtos
+
+| Produto | O que faz | Documentação |
+| --- | --- | --- |
+| **PayZu Pix** | Receba e envie Pix direto do seu sistema, usando o saldo da sua conta PayZu. | [Guias](https://docs.payzu.com.br/docs/pix/sobre) · [Referência](https://docs.payzu.com.br/api/pix/bearer-token) |
+| **PayZu Conta Hub** | Movimente a sua conta PayZu pelo seu sistema. | [Guias](https://docs.payzu.com.br/docs/conta-hub/sobre) · [Referência](https://docs.payzu.com.br/api/conta-hub/post-oauth-token) |
+| **PayZu Payments** | Cobre no cartão de crédito a partir do seu próprio checkout, à vista ou em até 12 parcelas. | [Guias](https://docs.payzu.com.br/docs/payments/sobre) · [Referência](https://docs.payzu.com.br/api/payments/post-token) |
+| **PayZu Gateway** | Cobre no cartão de crédito e no Pix direto do seu sistema; toda cobrança é uma fatura. | [Guias](https://docs.payzu.com.br/docs/gateway/sobre) · [Referência](https://docs.payzu.com.br/api/gateway/api-key-auth) |
+| **PayZu Câmbio** | Compre USDT com o saldo em reais da sua Exchange e saque para as suas carteiras. | [Guias](https://docs.payzu.com.br/docs/cambio/sobre) · [Referência](https://docs.payzu.com.br/api/cambio/read-api-key) |
+| **PayZu Onboarding** | Abra contas para os clientes da sua empresa, pessoas físicas e empresas. | [Guias](https://docs.payzu.com.br/docs/onboarding/sobre) · [Referência](https://docs.payzu.com.br/api/onboarding/exchange-token) |
+| **PayZu Cell** | Conecte o seu sistema à operadora móvel virtual da PayZu. | [Guias](https://docs.payzu.com.br/docs/cell/sobre) · [Referência](https://docs.payzu.com.br/api/cell/get-me) |
 
 ## Para desenvolvedores
 
-| Recurso                                                                                | O que tem                                                                |
-| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [docs.payzu.com.br](https://docs.payzu.com.br)                                         | Documentação oficial em PT, EN e 中文                                     |
-| [docs.payzu.com.br/api/pix/post-pix](https://docs.payzu.com.br/api/pix/post-pix) | 29 endpoints Pix com try-it interativo                |
-| [dev.payzu.com.br](https://dev.payzu.com.br)                                           | Postman público com mock server, Bearer Auth, environments               |
-| [github.com/PayZuPlus/payzu-sdks](https://github.com/PayZuPlus/payzu-sdks)              | SDKs oficiais Node, Python, Go e PHP gerados do OpenAPI                  |
-| [docs.payzu.com.br/openapi/pix.json](https://docs.payzu.com.br/openapi/pix.json)                | Especificação OpenAPI 3 source-of-truth                                  |
-
-## 5 produtos
-
-| Produto              | API REST | Documentação                                                                                       |
-| -------------------- | -------- | -------------------------------------------------------------------------------------------------- |
-| **Pix Processamento** | 29 endpoints | [docs.payzu.com.br/docs/pix/sobre](https://docs.payzu.com.br/docs/pix/sobre)        |
-| **Conta Digital**     | em breve | [docs.payzu.com.br/docs/conta-hub/sobre](https://docs.payzu.com.br/docs/conta-hub/sobre)                |
-| **Cartão de Crédito** | em breve | [docs.payzu.com.br/docs/payments/sobre](https://docs.payzu.com.br/docs/payments/sobre)                              |
-| **PayZu Cell**        | em breve | [docs.payzu.com.br/docs/cell/sobre](https://docs.payzu.com.br/docs/cell/sobre)                                  |
-| **Crypto**            | em breve | [docs.payzu.com.br](https://docs.payzu.com.br)                              |
+| Recurso | O que tem |
+| --- | --- |
+| [Comece aqui](https://docs.payzu.com.br/docs/comece-aqui/introducao) | Qual produto usar, ambientes, autenticação e a primeira chamada |
+| [SDKs](https://docs.payzu.com.br/sdks) | PayZu Pix em Node.js, Python, PHP, Ruby, Java e Go, em [PayZuAI/payzu-sdks](https://github.com/PayZuAI/payzu-sdks) |
+| [Coleções do Postman](https://docs.payzu.com.br/postman) | Uma coleção por produto |
+| [Sandbox](https://docs.payzu.com.br/sandbox) | Credencial de teste do PayZu Pix, sem dinheiro real |
+| [MCP](https://ia.payzu.com.br) | A conta PayZu no Claude, Cursor e outros agentes de IA, em [PayZuAI/payzu-mcp](https://github.com/PayZuAI/payzu-mcp) |
+| [llms.txt](https://docs.payzu.com.br/llms.txt) | A documentação inteira em texto, para IA |
 
 ## Contato
 
