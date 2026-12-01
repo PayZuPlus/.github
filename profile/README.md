@@ -13,7 +13,7 @@ A PayZu oferece uma plataforma financeira completa com APIs REST, webhooks em te
 | Recurso                                                                                | O que tem                                                                |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
 | [docs.payzu.com.br](https://docs.payzu.com.br)                                         | Documentação oficial em PT, EN e 中文                                     |
-| [docs.payzu.com.br/docs/pix/sobre](https://docs.payzu.com.br/docs/pix/sobre) | 29 endpoints Pix com try-it interativo                |
+| [docs.payzu.com.br/api/pix/post-pix](https://docs.payzu.com.br/api/pix/post-pix) | 29 endpoints Pix com try-it interativo                |
 | [dev.payzu.com.br](https://dev.payzu.com.br)                                           | Postman público com mock server, Bearer Auth, environments               |
 | [github.com/PayZuPlus/payzu-sdks](https://github.com/PayZuPlus/payzu-sdks)              | SDKs oficiais Node, Python, Go e PHP gerados do OpenAPI                  |
 | [docs.payzu.com.br/openapi/pix.json](https://docs.payzu.com.br/openapi/pix.json)                | Especificação OpenAPI 3 source-of-truth                                  |
